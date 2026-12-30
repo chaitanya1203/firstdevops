@@ -1,0 +1,12 @@
+Linux Basic Commands:
+1. pwd - Show current directory
+2. ls - List files and directories
+3. cd - Change directory
+4. mkdir - Create a directory
+5. touch - Create an empty file
+6. cp - Copy files
+7. mv - Move or rename files
+8. rm - Remove files
+9. cat - Display file contents
+10. grep - Search text in files
+
